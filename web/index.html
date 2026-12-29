@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <meta charset="UTF-8">
+    <title>{{PAGE_TITLE}} - Markdown Preview</title>
+    <style>
+{{APP_CSS}}
+    </style>
+    <link id="theme-css" rel="stylesheet" href="/theme.css">
+</head>
+<body>
+<div class="toolbar">
+    <span class="doc-title">{{DOC_TITLE}}</span>
+    <span class="page-info" id="pageInfo"></span>
+    <button type="button" onclick="window.print()">Export PDF</button>
+</div>
+<div id="preview">
+    <div id="preview-inner">
+        <div id="pages"></div>
+    </div>
+</div>
+<div id="source" hidden>
+{{BODY}}
+</div>
+<script>
+{{APP_JS}}
+</script>
+</body>
+</html>
